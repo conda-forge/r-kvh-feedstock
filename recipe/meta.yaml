@@ -3,7 +3,7 @@
 
 package:
   name: r-kvh
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c03eae684aa8fa70b956ffab09b436073b68d7d9df94b48626b1d138d177066e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
